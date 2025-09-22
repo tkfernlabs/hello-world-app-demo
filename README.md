@@ -6,6 +6,17 @@ A modern full-stack Hello World application with React frontend, Node.js/Express
 
 - **Frontend Application**: https://frontend-morphvm-a2pzzf0x.http.cloud.morph.so
 - **Backend API**: https://backend-morphvm-a2pzzf0x.http.cloud.morph.so
+- **GitHub Repository**: https://github.com/tkfernlabs/hello-world-app-demo
+
+## ✨ Features
+
+- **Full CRUD Operations**: Create, Read, and Delete messages
+- **Search Functionality**: Find messages by their ID
+- **Real-time Health Monitoring**: Check server and database status
+- **Responsive Design**: Mobile-friendly interface with Tailwind CSS
+- **Modern Tech Stack**: React, TypeScript, Node.js, PostgreSQL
+- **Cloud Deployment**: Hosted on Morph cloud platform
+- **Database as a Service**: Using Neon PostgreSQL
 
 ## Backend API
 
@@ -138,15 +149,42 @@ serve -s build -l 3000
 ```
 hello-world-app/
 ├── frontend/                # React frontend
-│   ├── public/
+│   ├── public/             # Static assets
 │   ├── src/
-│   │   ├── components/      # React components
-│   │   ├── services/        # API services
+│   │   ├── components/     # React components
+│   │   │   ├── Alert.tsx   # Alert notifications
+│   │   │   ├── Loading.tsx # Loading spinner
+│   │   │   └── MessageCard.tsx # Message display
+│   │   ├── services/       # API services
+│   │   │   └── api.ts      # Backend API client
 │   │   ├── types.ts        # TypeScript types
 │   │   ├── config.ts       # Configuration
-│   │   └── App.tsx         # Main app component
-│   └── package.json
+│   │   ├── App.tsx         # Main app component
+│   │   └── index.css       # Tailwind CSS
+│   ├── .env                # Environment variables
+│   ├── .env.example        # Example env file
+│   └── package.json        # Dependencies
 ├── server.js               # Express backend
 ├── package.json            # Backend dependencies
+├── .env                    # Backend environment variables
+├── .gitignore              # Git ignore rules
 └── README.md               # This file
 ```
+
+## 🚀 Deployment
+
+### Backend Deployment
+The backend is deployed on Morph cloud and exposed on port 3001:
+- External URL: https://backend-morphvm-a2pzzf0x.http.cloud.morph.so
+- Running with Node.js and Express
+- Connected to Neon PostgreSQL database
+
+### Frontend Deployment
+The frontend is deployed on Morph cloud and exposed on port 3000:
+- External URL: https://frontend-morphvm-a2pzzf0x.http.cloud.morph.so
+- Served using the `serve` package for production builds
+- Connected to the backend API via environment variables
+
+## 📝 License
+
+This project is open source and available for educational purposes.
