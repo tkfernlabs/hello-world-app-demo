@@ -14,7 +14,7 @@ const api = axios.create({
 export const apiService = {
   // Check health status
   checkHealth: async (): Promise<HealthStatus> => {
-    const response = await api.get('/api/health');
+    const response = await api.get('/health');
     return response.data;
   },
 
